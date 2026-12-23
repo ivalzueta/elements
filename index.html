@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#111111" />
+    <link rel="icon" type="image/png" href="/elements/estadio-192.png" />
+    <link rel="apple-touch-icon" href="/elements/estadio-192.png" />
+    <link rel="manifest" href="/elements/estadio.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Elements" />
+    <meta name="application-name" content="Elements" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+    <title>Elements</title>
+    <script type="module" crossorigin src="/elements/assets/estadio-D18VL8NF.js"></script>
+    <link rel="stylesheet" crossorigin href="/elements/assets/estadio-D78W3niv.css">
+  <script id="vite-plugin-pwa:register-sw" src="/elements/registerSW.js"></script></head>
+  <body>
+    <div id="root"><p id="arranque" style="margin:0;padding:24px;font:700 18px system-ui,sans-serif;color:#ffd400">Cargando Elements…</p></div>
+    <script>
+      // Si algo falla al arrancar, se dice en pantalla en vez de quedarse en negro.
+      addEventListener('error', function (e) {
+        var p = document.getElementById('arranque')
+        if (p) p.textContent = 'No se ha podido abrir el juego: ' + (e.message || 'error al cargar') + '. Prueba a actualizar Chrome.'
+      }, true)
+    </script>
+  </body>
+</html>
